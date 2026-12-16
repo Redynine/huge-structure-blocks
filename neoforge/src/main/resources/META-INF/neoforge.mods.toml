@@ -16,7 +16,7 @@ Structure blocks. But bigger.
 [[dependencies.hugestructureblocks]]
 modId = "neoforge"
 type = "required"
-versionRange = "[21.8,)"
+versionRange = "[26.4,)"
 ordering = "NONE"
 side = "BOTH"
 
